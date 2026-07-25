@@ -1,0 +1,6 @@
+{
+  "name": "Parinda Befikr Travels",
+  "description": "Premium luxury travel agency for Northern Pakistan - Hunza, Skardu, Fairy Meadows, Kashmir, and more.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
