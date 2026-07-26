@@ -99,8 +99,8 @@ export const Navbar: React.FC<NavbarProps> = ({
       <nav 
         className={`transition-all duration-300 px-4 md:px-8 ${
           scrolled 
-            ? 'bg-white/90 dark:bg-slate-950/90 backdrop-blur-md shadow-lg shadow-slate-900/5 border-b border-slate-200/80 dark:border-slate-800 py-3' 
-            : 'bg-white/60 dark:bg-slate-950/60 backdrop-blur-sm py-4 border-b border-slate-200/40 dark:border-slate-800/40'
+            ? 'bg-[#020617] py-3 shadow-xl border-b border-slate-800'
+            : 'bg-[#020617] py-4 border-b border-slate-800'
         }`}
       >
         <div className="max-w-7xl mx-auto flex items-center justify-between">
