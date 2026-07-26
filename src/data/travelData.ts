@@ -585,11 +585,11 @@ export const FAQS: FAQItem[] = [
 export const TEAM_MEMBERS: TeamMember[] = [
   {
     id: 'tm-1',
-    name: 'Syed Hamza Ali',
+    name: 'Mr Touseef Ahmed',
     role: 'Founder & Managing Director',
-    bio: 'Passionate mountaineer with over 12 years of experience leading expeditions across Karakoram and Himalayas.',
-    image: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80',
-    experienceYears: 12,
+    bio: 'Passionate traveller with over 7+ years of experience leading expeditions across Karakoram and Himalayas.',
+    image: 'Touseef.jpg',
+    experienceYears: 7,
     phone: '+92 341 7451712'
   },
   {
