@@ -33,10 +33,10 @@ export const PackageDetailModal: React.FC<PackageDetailModalProps> = ({
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-md animate-in fade-in duration-200 overflow-y-auto">
-      <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl max-w-4xl w-full max-h-[90vh] overflow-hidden flex flex-col shadow-2xl relative my-auto">
+      <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl max-w-5xl w-full max-h-[95vh] overflow-hidden flex flex-col shadow-2xl relative my-auto">
         
         {/* Header Image & Title Banner */}
-        <div className="relative h-64 sm:h-80 flex-shrink-0">
+        <div className="relative h-40 sm:h-48 flex-shrink-0">
           <img
             src={pkg.image}
             alt={pkg.title}
@@ -86,10 +86,10 @@ export const PackageDetailModal: React.FC<PackageDetailModalProps> = ({
         </div>
 
         {/* Modal Navigation Tabs */}
-        <div className="flex border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 px-6 pt-3 flex-shrink-0">
+        <div className="flex border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 px-3 pt-1 flex-shrink-0">
           <button
             onClick={() => setActiveTab('itinerary')}
-            className={`px-5 py-3 text-xs sm:text-sm font-bold transition-all border-b-2 -mb-px ${
+            className={`px-3 py-1 text-[11px] sm:text-xs font-semibold transition-all border-b-2 -mb-px ${
               activeTab === 'itinerary'
                 ? 'border-red-600 text-red-600 dark:text-red-400'
                 : 'border-transparent text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
@@ -120,7 +120,7 @@ export const PackageDetailModal: React.FC<PackageDetailModalProps> = ({
         </div>
 
         {/* Tab Content Body */}
-        <div className="p-6 overflow-y-auto flex-1 space-y-6 text-slate-800 dark:text-slate-200">
+        <div className="p-8 overflow-y-auto flex-1 space-y-8 text-slate-800 dark:text-slate-200">
           {activeTab === 'itinerary' && (
             <div className="space-y-6">
               <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-300">
@@ -202,17 +202,17 @@ export const PackageDetailModal: React.FC<PackageDetailModalProps> = ({
         </div>
 
         {/* Footer Pricing & Instant Booking Action */}
-        <div className="p-6 bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4 flex-shrink-0">
+        <div className="px-5 py-3 bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-3 flex-shrink-0">
           <div>
-            <span className="text-xs text-slate-500 dark:text-slate-400 block font-medium">
+            <span className="text-[11px] text-slate-500 dark:text-slate-400 block font-medium">
               Total Package Cost per person
             </span>
             <div className="flex items-baseline gap-2">
-              <span className="text-2xl sm:text-3xl font-extrabold font-heading text-slate-900 dark:text-white">
+              <span className="text-xl sm:text-2xl font-extrabold font-heading text-slate-900 dark:text-white">
                 PKR {pkg.pricePKR.toLocaleString()}
               </span>
               {pkg.origPricePKR && (
-                <span className="text-sm text-slate-400 line-through">
+                <span className="text-xs text-slate-400 line-through">
                   PKR {pkg.origPricePKR.toLocaleString()}
                 </span>
               )}
