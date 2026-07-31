@@ -24,7 +24,14 @@ export interface TourPackage {
   nextDeparture: string;
   description: string;
   itinerary: ItineraryDay[];
-  featured?: boolean;
+
+majorDestinations?: {
+  name: string;
+  image: string;
+  description: string;
+}[];
+
+featured?: boolean;
 }
 
 export interface UpcomingTrip {

@@ -22,8 +22,8 @@ export const TOUR_PACKAGES: TourPackage[] = [
     destination: 'Hunza Valley',
     duration: '6 Days / 5 Nights',
     durationDays: 6,
-    pricePKR: 65000,
-    origPricePKR: 78000,
+    pricePKR: 30000,
+    origPricePKR: 40000,
     rating: 4.95,
     reviewCount: 142,
     image: '/passu_cones_highway.jpg',
@@ -35,10 +35,75 @@ export const TOUR_PACKAGES: TourPackage[] = [
       '/hunza_attabad_lake.jpg',
       '/rakaposhi_hunza_mountain.jpg'
     ],
+  destinationGallery: [
+
+{
+id:"1",
+
+name:"Rakaposhi View Point",
+
+image:"/rakaposhi_hunza_mountain.jpg",
+
+shortDescription:"View the majestic Rakaposhi Peak from KKH."
+},
+
+{
+id:"2",
+
+name:"Attabad Lake",
+
+image:"/hunza_attabad_lake.jpg",
+
+shortDescription:"Enjoy boating in crystal clear turquoise water."
+},
+
+{
+id:"3",
+
+name:"Passu Cones",
+
+image:"/hunza_passu_cones.jpg",
+
+shortDescription:"Most photographed mountain in Pakistan."
+},
+
+{
+id:"4",
+
+name:"Baltit Fort",
+
+image:"/baltit_fort_hunza.jpg",
+
+shortDescription:"700-year-old historical fort."
+},
+
+{
+id:"5",
+
+name:"Altit Fort",
+
+image:"/baltit_fort_hunza.jpg",
+
+shortDescription:"Oldest settlement of Hunza."
+},
+
+{
+id:"6",
+
+name:"Hussaini Bridge",
+
+image:"/passu_cones_highway.jpg",
+
+shortDescription:"World famous suspension bridge."
+}
+
+],
     highlights: [
       'Attabad Lake Boating & Jet Skiing',
       'Iconic Passu Cones & Hussaini Suspension Bridge',
       'Historical Baltit & Altit Forts',
+      'Naltar Valley,Strangi,Blue Lakes',
+      'Pak-China Border',
       'Sunset at Eagle’s Nest Viewpoint (Duikar)',
       'Hussaini Bridge Adventure Walk'
     ],
@@ -58,6 +123,20 @@ export const TOUR_PACKAGES: TourPackage[] = [
     groupSize: '12 - 20 Persons',
     nextDeparture: 'Aug 05, 2026',
     description: 'Experience the crown jewel of Northern Pakistan. Walk through ancient apricot orchards, sail on the turquoise waters of Attabad Lake, and witness the Majestic Passu Cones standing tall against the Karakoram sky.',
+    transport: 'Luxury Coaster / Grand Cabin',
+accommodation: '3 & 4 Star Hotels',
+meals: 'Breakfast + Dinner',
+meetingPoint: 'Daewoo Terminal Islamabad',
+bestSeason: 'April - October',
+elevation: '15,397 ft',
+cancellationPolicy: 'Free cancellation 7 days before departure',
+thingsToCarry: [
+  'Warm Jacket',
+  'Hiking Shoes',
+  'Sunglasses',
+  'Power Bank',
+  'Original CNIC'
+],
     featured: true,
     itinerary: [
       { day: 1, title: 'Departure from Islamabad / Lahore to Naran or Chilas', description: 'Meet up at midnight, travel via Hazara Motorway and Naran / Babusar Top. Check-in at Chilas hotel for dinner and rest.' },
@@ -66,337 +145,1092 @@ export const TOUR_PACKAGES: TourPackage[] = [
       { day: 4, title: 'Day Trip to Khunjerab Pass (World Highest Paved Border)', description: 'Drive along KKH to Pak-China Border at 15,397 ft. Spot marmots and ibex along the Karakoram National Park.' },
       { day: 5, title: 'Baltit Fort & Eagle’s Nest Sunset', description: 'Explore 700-year-old Baltit Fort in Karimabad bazaar. Drive to Duikar for breathtaking sunset views over Hunza river.' },
       { day: 6, title: 'Return Journey to Islamabad', description: 'Breakfast, check-out, and travel back via Babusar / Abbottabad with sweet memories. Reach Islamabad by late evening.' }
-    ]
+    ],
   },
+
   {
-    id: 'skardu-adventure',
-    title: 'Skardu & Shangrila Lakes Gateway',
-    destination: 'Skardu',
-    duration: '7 Days / 6 Nights',
-    durationDays: 7,
-    pricePKR: 85000,
-    origPricePKR: 98000,
-    rating: 4.98,
-    reviewCount: 188,
-    image: '/skardu_shangrila_lake.jpg',
-    gallery: [
-      '/skardu_shangrila_lake.jpg',
-      '/skardu_katpana_cold_desert.jpg'
-    ],
-    highlights: [
-      'Shangrila Resort & Lower Kachura Lake',
-      'Katpana Cold Desert Sand Dunes & Quad Biking',
-      'Upper Kachura Lake Boating & Trout Tasting',
-      'Mantoka Waterfall & Shigar Fort Palace',
-      'Satpara Lake & Skardu Bazar Shopping'
-    ],
-    includedServices: [
-      '4x4 Prado / Grand Cabin Transportation',
-      'Premium Hotel / Resort Accommodation',
-      'All Breakfasts & Traditional Dinners',
-      'Bonfire & Cultural Musical Evening',
-      'Jeep Track Transfers included'
-    ],
-    excludedServices: [
-      'Quad Biking / Paragliding Fees',
-      'Personal travel insurance',
-      'Beverages and extra meals'
-    ],
-    difficulty: 'Easy',
-    groupSize: '10 - 18 Persons',
-    nextDeparture: 'Aug 10, 2026',
-    description: 'Immerse yourself in Baltistan’s desert, lakes, and high peaks. Skardu offers an unforgettable mix of luxury resort comfort and wilderness beauty.',
-    featured: true,
-    itinerary: [
-      { day: 1, title: 'Islamabad to Chilas / Skardu Route', description: 'Depart early morning via Jaglot-Skardu road or Babusar Top. Overnight stay in Chilas or Jaglot.' },
-      { day: 2, title: 'Arrival in Skardu & Lower Kachura (Shangrila)', description: 'Arrive at the famous heart-shaped Shangrila Lake. Check-in, enjoy lake walk and dinner.' },
-      { day: 3, title: 'Upper Kachura Lake & Katpana Desert Sunset', description: 'Hike to pristine Upper Kachura Lake. Evening dune walking in Katpana Cold Desert with sunset photos.' },
-      { day: 4, title: 'Shigar Valley & 400-Year-Old Shigar Fort', description: 'Visit the historic Serena Shigar Fort palace, organic gardens, and Blind Lake.' },
-      { day: 5, title: 'Manthoka Waterfall & Khaplu Fort Excursion', description: 'Marvel at Manthoka Waterfall cascading down granite cliffs, visit Khaplu Palace.' },
-      { day: 6, title: 'Satpara Lake & Return Drive', description: 'Visit Satpara Lake dam, shop for dry fruits and gems in Skardu, start return trip.' },
-      { day: 7, title: 'Arrival in Islamabad', description: 'Reach Islamabad by evening with lifelong memories of Baltistan.' }
-    ]
-  },
+  id: 'skardu-adventure',
+  title: 'Skardu & Shangrila Lakes Gateway',
+  destination: 'Skardu',
+  duration: '7 Days / 6 Nights',
+  durationDays: 7,
+
+  pricePKR: 85000,
+  origPricePKR: 98000,
+
+  rating: 4.98,
+  reviewCount: 188,
+
+  image: '/skardu_shangrila_lake.jpg',
+
+  gallery: [
+    '/skardu_shangrila_lake.jpg',
+    '/skardu_katpana_cold_desert.jpg',
+    '/shigar_fort.jpg',
+    '/satpara_lake.jpg',
+    '/upper_kachura.jpg',
+    '/manthoka_waterfall.jpg'
+  ],
+
+  destinationGallery: [
+    {
+      id: 1,
+      name: 'Shangrila Lake',
+      image: '/skardu_shangrila_lake.jpg',
+      shortDescription:
+        'The famous heart-shaped lake surrounded by lush gardens and mountains.'
+    },
+    {
+      id: 2,
+      name: 'Katpana Cold Desert',
+      image: '/skardu_katpana_cold_desert.jpg',
+      shortDescription:
+        'One of the world’s highest cold deserts, famous for white sand dunes.'
+    },
+    {
+      id: 3,
+      name: 'Shigar Fort',
+      image: '/shigar_fort.jpg',
+      shortDescription:
+        'A beautifully restored 400-year-old palace showcasing Baltistan heritage.'
+    },
+    {
+      id: 4,
+      name: 'Satpara Lake',
+      image: '/satpara_lake.jpg',
+      shortDescription:
+        'Crystal-clear alpine lake supplying water to Skardu Valley.'
+    }
+  ],
+
+  highlights: [
+    'Shangrila Resort & Lower Kachura Lake',
+    'Katpana Cold Desert & Quad Biking',
+    'Upper Kachura Lake Boating',
+    'Shigar Fort & Historic Palace',
+    'Manthoka Waterfall',
+    'Satpara Lake',
+    'Skardu Bazaar Shopping'
+  ],
+
+  includedServices: [
+    'Luxury Grand Cabin / Coaster Transport',
+    '3 & 4 Star Hotel Accommodation',
+    'Daily Breakfast & Dinner',
+    'Professional Tour Guide',
+    'Bonfire Night',
+    'Photography Assistance',
+    'All Toll Taxes & Parking',
+    'Basic First Aid'
+  ],
+
+  excludedServices: [
+    'Lunch & Personal Meals',
+    'Quad Bike Charges',
+    'Boating Tickets',
+    'Personal Expenses',
+    'Travel Insurance',
+    'Any Item Not Mentioned'
+  ],
+
+  thingsToCarry: [
+    'Warm Jacket',
+    'Comfortable Shoes',
+    'Sunglasses',
+    'Power Bank',
+    'Personal Medicines',
+    'Water Bottle',
+    'Camera',
+    'National ID Card'
+  ],
+
+  cancellationPolicy:
+    'Cancellation 10 days before departure: 70% refund. 5–9 days: 50% refund. Less than 5 days: No refund.',
+
+  difficulty: 'Easy',
+
+  groupSize: '10 - 18 Persons',
+
+  nextDeparture: 'Aug 10, 2026',
+
+  transport: 'Luxury Grand Cabin / Coaster',
+
+  accommodation: '3 & 4 Star Hotels',
+
+  meals: 'Breakfast + Dinner',
+
+  elevation: '7,316 ft',
+
+  bestSeason: 'May - October',
+
+  description:
+    'Discover the breathtaking beauty of Baltistan with an unforgettable journey through Skardu. Explore the iconic Shangrila Resort, Upper & Lower Kachura Lakes, Katpana Cold Desert, historic Shigar Fort, Manthoka Waterfall, and Satpara Lake while enjoying comfortable accommodation, delicious local cuisine, and spectacular mountain scenery.',
+
+  featured: true,
+
+  itinerary: [
+    {
+      day: 1,
+      title: 'Islamabad to Chilas / Jaglot',
+      description:
+        'Depart early morning via Hazara Motorway and Karakoram Highway. Overnight stay in Chilas or Jaglot.'
+    },
+    {
+      day: 2,
+      title: 'Arrival in Skardu & Shangrila Lake',
+      description:
+        'Travel to Skardu, visit Lower Kachura (Shangrila Lake), enjoy lakeside views and hotel check-in.'
+    },
+    {
+      day: 3,
+      title: 'Upper Kachura Lake & Katpana Desert',
+      description:
+        'Explore Upper Kachura Lake, optional boating, then visit Katpana Cold Desert for sunset photography.'
+    },
+    {
+      day: 4,
+      title: 'Shigar Valley & Historic Fort',
+      description:
+        'Visit the magnificent Shigar Fort, Amburiq Mosque, Blind Lake and explore traditional Balti culture.'
+    },
+    {
+      day: 5,
+      title: 'Manthoka Waterfall & Khaplu',
+      description:
+        'Full-day excursion to Manthoka Waterfall and Khaplu Fort with scenic mountain landscapes.'
+    },
+    {
+      day: 6,
+      title: 'Satpara Lake & Local Market',
+      description:
+        'Visit Satpara Lake, explore Skardu Bazaar, shop for gemstones, handicrafts and dry fruits.'
+    },
+    {
+      day: 7,
+      title: 'Return to Islamabad',
+      description:
+        'Depart early morning and travel back to Islamabad with unforgettable memories of Baltistan.'
+    }
+  ]
+},
   {
-    id: 'fairy-meadows-trek',
-    title: 'Fairy Meadows & Nanga Parbat Base Camp Trek',
-    destination: 'Fairy Meadows',
-    duration: '5 Days / 4 Nights',
-    durationDays: 5,
-    pricePKR: 52000,
-    origPricePKR: 62000,
-    rating: 4.92,
-    reviewCount: 96,
-    image: '/fairy_meadows_reflection.jpg',
-    gallery: [
-      '/fairy_meadows_reflection.jpg',
-      '/fairy_meadows_nanga_parbat.jpg',
-      '/fm_morning.jpg'
-    ],
-    highlights: [
-      'Thrilling Raikot Bridge 4x4 Jeep Safari',
-      '3-Hour Pine Forest Trek to Fairy Meadows',
-      'Unobstructed View of Nanga Parbat (8,126m Killer Mountain)',
-      'Day Trek to Beyal Camp & Nanga Parbat Viewpoint',
-      'Stargazing & Camping under Milky Way'
-    ],
-    includedServices: [
-      'Dedicated 4x4 Willy Jeeps for Raikot-Tattoo',
-      'Fairy Meadows Wooden Cottage / Heated Tents',
-      'Porter service for main luggage',
-      'All meals (Breakfast, Lunch, Dinner)',
-      'Professional Mountain Guide'
-    ],
-    excludedServices: [
-      'Horse riding fees (Optional for trek)',
-      'Extra warm clothing rental',
-      'Personal snacks'
-    ],
-    difficulty: 'Moderate',
-    groupSize: '8 - 15 Persons',
-    nextDeparture: 'Aug 12, 2026',
-    description: 'Walk in the legend of Fairy Meadows, where lush green alpine pastures sit right at the foot of the mighty Nanga Parbat wall.',
-    featured: true,
-    itinerary: [
-      { day: 1, title: 'Islamabad to Raikot Bridge', description: 'Overnight drive from Islamabad through KKH to Raikot Bridge.' },
-      { day: 2, title: 'Jeep Safari to Tattoo Village & Trek to Fairy Meadows', description: 'Board legendary mountain jeeps for a thrilling cliff ride, followed by a scenic pine forest hike.' },
-      { day: 3, title: 'Trek to Beyal Camp & Nanga Parbat Base Camp', description: 'Day trek through birch forests to Beyal Camp and Raikot Glacier viewpoint under Nanga Parbat.' },
-      { day: 4, title: 'Descent to Tattoo & Drive to Chilas / Besham', description: 'Hike down to jeeps, drive back to Chilas/Besham for luxury hotel stay and hot bath.' },
-      { day: 5, title: 'Return to Islamabad', description: 'Arrival back in Islamabad by late afternoon.' }
-    ]
-  },
+  id: 'fairy-meadows-trek',
+  title: 'Fairy Meadows & Nanga Parbat Base Camp Trek',
+  destination: 'Fairy Meadows',
+  duration: '5 Days / 4 Nights',
+  durationDays: 5,
+
+  pricePKR: 52000,
+  origPricePKR: 62000,
+
+  rating: 4.92,
+  reviewCount: 96,
+
+  image: '/fairy_meadows_reflection.jpg',
+
+  gallery: [
+    '/fairy_meadows_reflection.jpg',
+    '/fairy_meadows_nanga_parbat.jpg',
+    '/fm_morning.jpg',
+    '/beyal_camp.jpg',
+    '/raikot_bridge.jpg',
+    '/tattoo_village.jpg'
+  ],
+
+  destinationGallery: [
+    {
+      id: 1,
+      name: 'Fairy Meadows',
+      image: '/fairy_meadows_reflection.jpg',
+      shortDescription:
+        'A breathtaking alpine meadow offering panoramic views of Nanga Parbat.'
+    },
+    {
+      id: 2,
+      name: 'Nanga Parbat View Point',
+      image: '/fairy_meadows_nanga_parbat.jpg',
+      shortDescription:
+        'Enjoy spectacular views of the world’s ninth-highest mountain.'
+    },
+    {
+      id: 3,
+      name: 'Beyal Camp',
+      image: '/beyal_camp.jpg',
+      shortDescription:
+        'A peaceful campsite surrounded by pine forests and glaciers.'
+    },
+    {
+      id: 4,
+      name: 'Raikot Bridge',
+      image: '/raikot_bridge.jpg',
+      shortDescription:
+        'Starting point for the thrilling jeep safari to Fairy Meadows.'
+    }
+  ],
+
+  highlights: [
+    'Thrilling Raikot Bridge Jeep Safari',
+    'Tattoo Village Adventure',
+    '3-Hour Trek through Pine Forest',
+    'Fairy Meadows Wooden Cottages',
+    'Nanga Parbat Base Camp View',
+    'Beyal Camp Hiking',
+    'Milky Way Stargazing',
+    'Bonfire Night'
+  ],
+
+  includedServices: [
+    'Luxury Transport',
+    '4x4 Jeep Transfers',
+    'Wooden Cottage Accommodation',
+    'Breakfast, Lunch & Dinner',
+    'Professional Mountain Guide',
+    'Main Luggage Porter',
+    'Bonfire Night',
+    'Basic First Aid'
+  ],
+
+  excludedServices: [
+    'Horse Riding Charges',
+    'Personal Snacks',
+    'Travel Insurance',
+    'Extra Beverages',
+    'Personal Expenses',
+    'Anything Not Mentioned'
+  ],
+
+  thingsToCarry: [
+    'Warm Jacket',
+    'Hiking Shoes',
+    'Raincoat',
+    'Power Bank',
+    'Torch',
+    'Personal Medicines',
+    'Water Bottle',
+    'CNIC'
+  ],
+
+  cancellationPolicy:
+    'Cancellation 10 days before departure: 70% refund. 5–9 days: 50% refund. Less than 5 days before departure: No refund.',
+
+  difficulty: 'Moderate',
+
+  groupSize: '8 - 15 Persons',
+
+  nextDeparture: 'Aug 12, 2026',
+
+  transport: 'Luxury Coaster + 4x4 Jeeps',
+
+  accommodation: 'Wooden Cottages / Heated Camps',
+
+  meals: 'Breakfast + Lunch + Dinner',
+
+  elevation: '10,800 ft',
+
+  bestSeason: 'May - September',
+
+  description:
+    'Experience the magical beauty of Fairy Meadows, one of Pakistan’s most scenic alpine destinations. Journey through the thrilling Raikot jeep track, trek beneath towering pine forests, stay in cozy wooden cottages, and witness the majestic Nanga Parbat—the Killer Mountain—standing proudly before you. This adventure combines mountain trekking, breathtaking landscapes, and unforgettable nights under a sky full of stars.',
+
+  featured: true,
+
+  itinerary: [
+    {
+      day: 1,
+      title: 'Islamabad to Raikot Bridge',
+      description:
+        'Departure from Islamabad via Hazara Motorway and Karakoram Highway. Overnight stay near Raikot Bridge.'
+    },
+    {
+      day: 2,
+      title: 'Jeep Safari & Trek to Fairy Meadows',
+      description:
+        'Ride the famous 4x4 jeep track to Tattoo Village followed by a scenic 3-hour trek through pine forests to Fairy Meadows.'
+    },
+    {
+      day: 3,
+      title: 'Beyal Camp & Nanga Parbat Viewpoint',
+      description:
+        'Morning hike to Beyal Camp with stunning views of Nanga Parbat and Raikot Glacier before returning to Fairy Meadows.'
+    },
+    {
+      day: 4,
+      title: 'Return Trek & Drive to Chilas',
+      description:
+        'Descend back to Tattoo Village, jeep ride to Raikot Bridge, then continue to Chilas for overnight stay.'
+    },
+    {
+      day: 5,
+      title: 'Return to Islamabad',
+      description:
+        'Travel back via the Karakoram Highway, arriving in Islamabad with unforgettable mountain memories.'
+    }
+  ]
+},
   {
-    id: 'kashmir-escape',
-    title: 'Neelum Valley Kashmir & Arang Kel Escape',
-    destination: 'Kashmir',
-    duration: '4 Days / 3 Nights',
-    durationDays: 4,
-    pricePKR: 38000,
-    origPricePKR: 45000,
-    rating: 4.88,
-    reviewCount: 110,
-    image: '/arang_kel_kashmir_cottages.jpg',
-    gallery: [
-      '/arang_kel_kashmir_cottages.jpg'
-    ],
-    highlights: [
-      'Kutton Waterfall & Dhani Waterfall',
-      'Keran Border (View across Line of Control)',
-      'Arang Kel Chairlift Ride & Village Walk',
-      'Sharda Temple Ruins & River Neelum Views',
-      'Taobat (Deepest point in Neelum Valley)'
-    ],
-    includedServices: [
-      'Coaster Saloon / Grand Cabin Transport',
-      'Riverside Hotel Stays in Keran & Sharda',
-      'Breakfasts & Kashmir Special Dinners',
-      'Bonfire & Musical Night',
-      'Tour Manager Support'
-    ],
-    excludedServices: [
-      'Chairlift / Dolly tickets',
-      'Jeep ride to Taobat',
-      'Personal expenses'
-    ],
-    difficulty: 'Easy',
-    groupSize: '15 - 24 Persons',
-    nextDeparture: 'Aug 14, 2026',
-    description: 'Paradise on Earth. Experience lush green forests, crystal-clear Neelum River, and charming wooden architecture in Keran, Sharda, and Arang Kel.',
-    featured: false,
-    itinerary: [
-      { day: 1, title: 'Islamabad to Keran via Muzaffarabad', description: 'Visit Dhani Waterfall, Kutton Waterfall, and check into Keran riverside hotel.' },
-      { day: 2, title: 'Sharda Ruins & Arang Kel Village Trek', description: 'Visit 500 AD Sharda Peeth University ruins, take chairlift and hike to Arang Kel meadow.' },
-      { day: 3, title: 'Day Excursion to Taobat', description: 'Jeep safari to Taobat where Neelum river enters Azad Kashmir. Bonfire night in Sharda.' },
-      { day: 4, title: 'Return Journey to Islamabad', description: 'Shop for Kashmiri shawls and honey in Muzaffarabad, arrive Islamabad by evening.' }
-    ]
-  },
+  id: 'kashmir-escape',
+  title: 'Neelum Valley Kashmir & Arang Kel Escape',
+  destination: 'Kashmir',
+  duration: '4 Days / 3 Nights',
+  durationDays: 4,
+
+  pricePKR: 38000,
+  origPricePKR: 45000,
+
+  rating: 4.88,
+  reviewCount: 110,
+
+  image: '/arang_kel_kashmir_cottages.jpg',
+
+  gallery: [
+    '/arang_kel_kashmir_cottages.jpg',
+    '/keran_neelum_river.jpg',
+    '/dhani_waterfall.jpg',
+    '/sharda_peeth.jpg',
+    '/taobat.jpg',
+    '/kutton_waterfall.jpg'
+  ],
+
+  destinationGallery: [
+    {
+      id: 1,
+      name: 'Arang Kel',
+      image: '/arang_kel_kashmir_cottages.jpg',
+      shortDescription:
+        'A breathtaking alpine village famous for its wooden cottages and lush green meadows.'
+    },
+    {
+      id: 2,
+      name: 'Keran',
+      image: '/keran_neelum_river.jpg',
+      shortDescription:
+        'A beautiful riverside destination overlooking the Neelum River and the Line of Control.'
+    },
+    {
+      id: 3,
+      name: 'Sharda',
+      image: '/sharda_peeth.jpg',
+      shortDescription:
+        'Historic town known for the ancient Sharda Peeth ruins and scenic river views.'
+    },
+    {
+      id: 4,
+      name: 'Taobat',
+      image: '/taobat.jpg',
+      shortDescription:
+        'The northernmost tourist destination of Neelum Valley with untouched natural beauty.'
+    }
+  ],
+
+  highlights: [
+    'Kutton Waterfall',
+    'Dhani Waterfall',
+    'Keran Border View',
+    'Sharda Peeth Ruins',
+    'Arang Kel Chairlift',
+    'Arang Kel Village Trek',
+    'Taobat Jeep Safari',
+    'Bonfire & Musical Night'
+  ],
+
+  includedServices: [
+    'Luxury Coaster / Grand Cabin Transport',
+    'Hotel Accommodation',
+    'Daily Breakfast',
+    'Traditional Kashmiri Dinner',
+    'Professional Tour Guide',
+    'Bonfire Night',
+    'Photography Assistance',
+    'Basic First Aid'
+  ],
+
+  excludedServices: [
+    'Chairlift Tickets',
+    'Taobat Jeep Charges',
+    'Lunch',
+    'Personal Expenses',
+    'Travel Insurance',
+    'Anything Not Mentioned'
+  ],
+
+  thingsToCarry: [
+    'Warm Jacket',
+    'Comfortable Shoes',
+    'Raincoat',
+    'Power Bank',
+    'Sunglasses',
+    'Personal Medicines',
+    'Water Bottle',
+    'CNIC'
+  ],
+
+  cancellationPolicy:
+    'Cancellation 10 days before departure: 70% refund. 5–9 days before departure: 50% refund. Less than 5 days before departure: No refund.',
+
+  difficulty: 'Easy',
+
+  groupSize: '15 - 24 Persons',
+
+  nextDeparture: 'Aug 14, 2026',
+
+  transport: 'Luxury Coaster / Grand Cabin',
+
+  accommodation: 'Riverside Hotels',
+
+  meals: 'Breakfast + Dinner',
+
+  elevation: '8,379 ft',
+
+  bestSeason: 'April - October',
+
+  description:
+    'Escape to the breathtaking Neelum Valley of Azad Kashmir, where crystal-clear rivers, lush green mountains, waterfalls, and charming wooden villages create a true paradise. Visit Keran, Sharda, Arang Kel, and Taobat while enjoying scenic landscapes, comfortable accommodation, and authentic Kashmiri hospitality.',
+
+  featured: false,
+
+  itinerary: [
+    {
+      day: 1,
+      title: 'Islamabad to Keran',
+      description:
+        'Travel via Muzaffarabad, visit Dhani Waterfall and Kutton Waterfall before reaching Keran for an overnight stay.'
+    },
+    {
+      day: 2,
+      title: 'Sharda & Arang Kel',
+      description:
+        'Visit the historic Sharda Peeth ruins, enjoy the chairlift ride, and hike to the beautiful Arang Kel village.'
+    },
+    {
+      day: 3,
+      title: 'Taobat Excursion',
+      description:
+        'Jeep safari to Taobat, explore the stunning landscapes where the Neelum River flows through untouched valleys, followed by a bonfire evening.'
+    },
+    {
+      day: 4,
+      title: 'Return to Islamabad',
+      description:
+        'Stop for shopping in Muzaffarabad, then continue your journey back to Islamabad with unforgettable memories.'
+    }
+  ]
+},
   {
-    id: 'deosai-plains-expedition',
-    title: 'Deosai Plains & Sheosar Lake Wilderness Expedition',
-    destination: 'Deosai Plains',
-    duration: '6 Days / 5 Nights',
-    durationDays: 6,
-    pricePKR: 72000,
-    origPricePKR: 85000,
-    rating: 4.96,
-    reviewCount: 74,
-    image: '/sheosar_lake_wildflowers.jpg',
-    gallery: [
-      '/sheosar_lake_wildflowers.jpg',
-      '/deosai_plains_horses.jpg'
-    ],
-    highlights: [
-      'Land of Giants (Deosai Plateau at 13,500 ft)',
-      'Sheosar Lake (Heart-shaped Alpine Lake)',
-      'Bara Pani & Kala Pani Golden Marmot Spotting',
-      'Night Glamping with Star Stargazing',
-      'Astore Valley & Rama Meadows Extension'
-    ],
-    includedServices: [
-      'Specialized 4x4 Mountain Jeeps',
-      'Luxury Glamping / Camp setup + Hotel Stay',
-      'Meals cooked by wilderness chef',
-      'Oxygen cylinder & high-altitude medical kit',
-      'Local Wildlife Guide'
-    ],
-    excludedServices: [
-      'Fishing equipment permits',
-      'Personal sleeping bags (available on rent)',
-      'Extra porter charges'
-    ],
-    difficulty: 'Moderate',
-    groupSize: '8 - 14 Persons',
-    nextDeparture: 'Aug 18, 2026',
-    description: 'Ascend to the second highest plateau in the world. Deosai turns into a endless sea of colorful wildflowers during summer, inhabited by Himalayan Brown Bears.',
-    featured: true,
-    itinerary: [
-      { day: 1, title: 'Islamabad to Chilas', description: 'Travel via Hazara Motorway and Babusar Pass to Chilas.' },
-      { day: 2, title: 'Chilas to Astore & Rama Meadows', description: 'Drive into Astore Valley, visit serene Rama Lake and pine forests.' },
-      { day: 3, title: 'Deosai Plateau Crossing & Sheosar Lake', description: 'Cross Deosai Gate, picnic at Sheosar Lake, witness Himalayan wildlife at Bara Pani.' },
-      { day: 4, title: 'Skardu City & Satpara Lake', description: 'Descend into Skardu Valley, visit Satpara Lake and local bazar.' },
-      { day: 5, title: 'Return Drive along Indus River', description: 'Drive along Jaglot-Skardu highway to Besham/Chilas.' },
-      { day: 6, title: 'Arrival in Islamabad', description: 'Reach Islamabad by evening.' }
-    ]
-  },
+  id: 'deosai-plains-expedition',
+  title: 'Deosai Plains & Sheosar Lake Wilderness Expedition',
+  destination: 'Deosai Plains',
+  duration: '6 Days / 5 Nights',
+  durationDays: 6,
+
+  pricePKR: 72000,
+  origPricePKR: 85000,
+
+  rating: 4.96,
+  reviewCount: 74,
+
+  image: '/sheosar_lake_wildflowers.jpg',
+
+  gallery: [
+    '/sheosar_lake_wildflowers.jpg',
+    '/deosai_plains_horses.jpg',
+    '/rama_meadows.jpg',
+    '/satpara_lake.jpg',
+    '/bara_pani.jpg',
+    '/himalayan_brown_bear.jpg'
+  ],
+
+  destinationGallery: [
+    {
+      id: 1,
+      name: 'Sheosar Lake',
+      image: '/sheosar_lake_wildflowers.jpg',
+      shortDescription:
+        'A crystal-clear alpine lake surrounded by colorful wildflowers and snow-capped peaks.'
+    },
+    {
+      id: 2,
+      name: 'Deosai National Park',
+      image: '/deosai_plains_horses.jpg',
+      shortDescription:
+        'The Land of Giants, famous for vast grasslands, wildlife, and breathtaking landscapes.'
+    },
+    {
+      id: 3,
+      name: 'Rama Meadows',
+      image: '/rama_meadows.jpg',
+      shortDescription:
+        'A lush green meadow in Astore Valley offering spectacular mountain scenery.'
+    },
+    {
+      id: 4,
+      name: 'Satpara Lake',
+      image: '/satpara_lake.jpg',
+      shortDescription:
+        'A peaceful alpine lake near Skardu with crystal-clear blue water.'
+    }
+  ],
+
+  highlights: [
+    'Land of Giants (13,500 ft Plateau)',
+    'Sheosar Lake',
+    'Rama Meadows',
+    'Bara Pani',
+    'Kala Pani',
+    'Himalayan Brown Bear Spotting',
+    'Luxury Glamping',
+    'Star Gazing Experience'
+  ],
+
+  includedServices: [
+    'Luxury Transport',
+    '4x4 Mountain Jeeps',
+    'Hotel + Luxury Glamping',
+    'Breakfast, Lunch & Dinner',
+    'Professional Tour Guide',
+    'Wildlife Guide',
+    'High Altitude Medical Kit',
+    'Bonfire Night'
+  ],
+
+  excludedServices: [
+    'Fishing Permit',
+    'Sleeping Bag Rental',
+    'Personal Expenses',
+    'Travel Insurance',
+    'Extra Snacks',
+    'Anything Not Mentioned'
+  ],
+
+  thingsToCarry: [
+    'Warm Jacket',
+    'Hiking Shoes',
+    'Rain Jacket',
+    'Sunglasses',
+    'Power Bank',
+    'Torch',
+    'Personal Medicines',
+    'CNIC'
+  ],
+
+  cancellationPolicy:
+    'Cancellation 10 days before departure: 70% refund. 5–9 days before departure: 50% refund. Less than 5 days before departure: No refund.',
+
+  difficulty: 'Moderate',
+
+  groupSize: '8 - 14 Persons',
+
+  nextDeparture: 'Aug 18, 2026',
+
+  transport: 'Luxury Coaster + 4x4 Jeeps',
+
+  accommodation: 'Luxury Glamping + Hotels',
+
+  meals: 'Breakfast + Lunch + Dinner',
+
+  elevation: '13,500 ft',
+
+  bestSeason: 'July - September',
+
+  description:
+    'Explore the breathtaking Deosai National Park, known as the Land of Giants. Experience endless alpine grasslands, colorful wildflowers, Sheosar Lake, Himalayan Brown Bears, Rama Meadows, and unforgettable nights beneath one of the clearest star-filled skies in Pakistan.',
+
+  featured: true,
+
+  itinerary: [
+    {
+      day: 1,
+      title: 'Islamabad to Chilas',
+      description:
+        'Travel via Hazara Motorway and Babusar Pass (season permitting) to Chilas for an overnight stay.'
+    },
+    {
+      day: 2,
+      title: 'Astore Valley & Rama Meadows',
+      description:
+        'Drive into the beautiful Astore Valley, explore Rama Meadows and enjoy the peaceful alpine surroundings.'
+    },
+    {
+      day: 3,
+      title: 'Deosai National Park & Sheosar Lake',
+      description:
+        'Enter Deosai Plains, visit Sheosar Lake, Bara Pani and Kala Pani while spotting marmots and Himalayan wildlife.'
+    },
+    {
+      day: 4,
+      title: 'Deosai Exploration & Skardu',
+      description:
+        'Morning exploration of Deosai Plateau before descending to Skardu, visiting Satpara Lake and local markets.'
+    },
+    {
+      day: 5,
+      title: 'Return Journey',
+      description:
+        'Drive back through the Karakoram Highway, enjoying scenic mountain landscapes before overnight stay.'
+    },
+    {
+      day: 6,
+      title: 'Arrival in Islamabad',
+      description:
+        'Return to Islamabad with unforgettable memories of Pakistan’s highest plateau.'
+    }
+  ]
+},
   {
-    id: 'swat-kalam-tour',
-    title: 'Swat Valley, Kalam & Mahodand Lake Explorer',
-    destination: 'Swat & Kalam',
-    duration: '4 Days / 3 Nights',
-    durationDays: 4,
-    pricePKR: 35000,
-    origPricePKR: 42000,
-    rating: 4.89,
-    reviewCount: 165,
-    image: '/swat_kalam_mahodand.jpg',
-    gallery: [
-      '/swat_kalam_mahodand.jpg',
-      '/swat_glacier_river.jpg',
-      '/kalam_snow_peaks.jpg'
-    ],
-    highlights: [
-      'Malam Jabba Ski Resort & Chairlift',
-      'Dense Ushu Forest & Glacier Walk',
-      'Mahodand Lake Boating & Trout Fish Feast',
-      'Matiltan Waterfall & Paloga Valley',
-      'Mingora Bazaar Swati Handcrafts'
-    ],
-    includedServices: [
-      'AC Coaster / Saloon Transport',
-      '3-Star Riverside Hotels in Kalam & Fizagat',
-      'Daily Breakfasts & Dinners',
-      'Local Jeep Ride to Mahodand',
-      'Group Tour Leader'
-    ],
-    excludedServices: [
-      'Malam Jabba Chairlift / Zipline tickets',
-      'Personal shopping',
-      'Lunch meals'
-    ],
-    difficulty: 'Easy',
-    groupSize: '16 - 26 Persons',
-    nextDeparture: 'Aug 20, 2026',
-    description: 'The Switzerland of the East! Enjoy alpine forests, rushing Swat river, ziplining at Malam Jabba, and crystal clear Mahodand Lake in Kalam.',
-    featured: false,
-    itinerary: [
-      { day: 1, title: 'Islamabad to Fizagat / Swat', description: 'Drive via Swat Expressway. Visit White Palace Swat and Fizagat park.' },
-      { day: 2, title: 'Malam Jabba Zipline & Drive to Kalam', description: 'Enjoy chairlift and sports at Malam Jabba, drive along Swat river to Kalam Valley.' },
-      { day: 3, title: 'Jeep Ride to Ushu Forest & Mahodand Lake', description: 'Explore thick cedar Ushu forest, Matiltan waterfall, and boating at Mahodand Lake.' },
-      { day: 4, title: 'Return Journey to Islamabad', description: 'Shop for Swati shawls and emeralds in Mingora, return to Islamabad.' }
-    ]
-  },
+  id: 'swat-kalam-tour',
+  title: 'Swat Valley, Kalam & Mahodand Lake Explorer',
+  destination: 'Swat & Kalam',
+  duration: '4 Days / 3 Nights',
+  durationDays: 4,
+
+  pricePKR: 35000,
+  origPricePKR: 42000,
+
+  rating: 4.89,
+  reviewCount: 165,
+
+  image: '/swat_kalam_mahodand.jpg',
+
+  gallery: [
+    '/swat_kalam_mahodand.jpg',
+    '/swat_glacier_river.jpg',
+    '/kalam_snow_peaks.jpg',
+    '/malam_jabba.jpg',
+    '/ushu_forest.jpg',
+    '/matiltan_waterfall.jpg',
+    '/white_palace_swat.jpg',
+    '/mingora_bazaar.jpg'
+  ],
+
+  destinationGallery: [
+    {
+      id: 1,
+      name: 'Mahodand Lake',
+      image: '/swat_kalam_mahodand.jpg',
+      shortDescription:
+        'A breathtaking alpine lake famous for boating, trout fishing, and crystal-clear turquoise water.'
+    },
+    {
+      id: 2,
+      name: 'Malam Jabba',
+      image: '/malam_jabba.jpg',
+      shortDescription:
+        'Pakistan’s premier ski resort featuring chairlifts, zipline, and mountain adventures.'
+    },
+    {
+      id: 3,
+      name: 'Ushu Forest',
+      image: '/ushu_forest.jpg',
+      shortDescription:
+        'A dense cedar forest offering peaceful walks, glaciers, and fresh mountain air.'
+    },
+    {
+      id: 4,
+      name: 'Matiltan Waterfall',
+      image: '/matiltan_waterfall.jpg',
+      shortDescription:
+        'A beautiful waterfall surrounded by snow-covered peaks and lush green valleys.'
+    }
+  ],
+
+  highlights: [
+    'Malam Jabba Ski Resort',
+    'Chairlift & Zipline',
+    'Mahodand Lake',
+    'Boating Experience',
+    'Ushu Forest',
+    'Matiltan Waterfall',
+    'White Palace Swat',
+    'Mingora Bazaar Shopping'
+  ],
+
+  includedServices: [
+    'Luxury AC Coaster / Grand Cabin',
+    '3-Star Hotel Accommodation',
+    'Breakfast & Dinner',
+    'Mahodand Jeep Transfer',
+    'Professional Tour Guide',
+    'Bonfire Night',
+    'Photography Assistance',
+    'Basic First Aid Kit'
+  ],
+
+  excludedServices: [
+    'Chairlift Tickets',
+    'Zipline Charges',
+    'Lunch',
+    'Personal Shopping',
+    'Travel Insurance',
+    'Anything Not Mentioned'
+  ],
+
+  thingsToCarry: [
+    'Warm Jacket',
+    'Comfortable Shoes',
+    'Raincoat',
+    'Sunglasses',
+    'Power Bank',
+    'Personal Medicines',
+    'Water Bottle',
+    'Original CNIC'
+  ],
+
+  cancellationPolicy:
+    'Cancellation 10 days before departure: 70% refund. 5–9 days before departure: 50% refund. Less than 5 days before departure: No refund.',
+
+  difficulty: 'Easy',
+
+  groupSize: '16 - 26 Persons',
+
+  nextDeparture: 'Aug 20, 2026',
+
+  transport: 'Luxury AC Coaster / Grand Cabin',
+
+  accommodation: '3-Star Riverside Hotels',
+
+  meals: 'Breakfast + Dinner',
+
+  elevation: '9,400 ft',
+
+  bestSeason: 'April - October',
+
+  description:
+    'Discover the breathtaking beauty of Swat Valley, often called the Switzerland of Pakistan. Visit Malam Jabba Ski Resort, explore the lush Ushu Forest, enjoy boating at Mahodand Lake, witness the beauty of Matiltan Waterfall, and experience the vibrant culture of Mingora while staying in comfortable riverside hotels.',
+
+  featured: false,
+
+  itinerary: [
+    {
+      day: 1,
+      title: 'Islamabad to Swat',
+      description:
+        'Travel via Swat Motorway, visit White Palace Swat and Fizagat Park before checking into your riverside hotel.'
+    },
+    {
+      day: 2,
+      title: 'Malam Jabba & Kalam',
+      description:
+        'Enjoy the famous chairlift, zipline and mountain scenery at Malam Jabba before driving through Bahrain to Kalam Valley.'
+    },
+    {
+      day: 3,
+      title: 'Mahodand Lake Adventure',
+      description:
+        'Take a thrilling jeep ride through Ushu Forest to Mahodand Lake. Visit Matiltan Waterfall, enjoy boating, trout fish, and breathtaking alpine scenery.'
+    },
+    {
+      day: 4,
+      title: 'Return to Islamabad',
+      description:
+        'Visit Mingora Bazaar for shopping before returning to Islamabad with unforgettable memories of Swat Valley.'
+    }
+  ]
+},
+ {
+  id: 'naran-kaghan-tour',
+  title: 'Naran Kaghan, Saif-ul-Malook & Babusar Top',
+  destination: 'Naran Kaghan',
+  duration: '3 Days / 2 Nights',
+  durationDays: 3,
+
+  pricePKR: 28000,
+  origPricePKR: 35000,
+
+  rating: 4.85,
+  reviewCount: 210,
+
+  image: '/naran_kaghan_highway.jpg',
+
+  gallery: [
+    '/naran_kaghan_highway.jpg',
+    '/naran_kaghan_dudipatsar_lake.jpg',
+    '/naran_kaghan_valley_road.jpg',
+    '/saif_ul_malook.jpg',
+    '/babusar_top.jpg',
+    '/lulusar_lake.jpg',
+    '/kunhar_river.jpg',
+    '/kiwai_waterfall.jpg'
+  ],
+
+  destinationGallery: [
+    {
+      id: 1,
+      name: 'Lake Saif-ul-Malook',
+      image: '/saif_ul_malook.jpg',
+      shortDescription:
+        'A legendary alpine lake surrounded by snow-capped mountains and crystal-clear waters.'
+    },
+    {
+      id: 2,
+      name: 'Babusar Top',
+      image: '/babusar_top.jpg',
+      shortDescription:
+        'One of Pakistan’s highest mountain passes offering breathtaking panoramic views.'
+    },
+    {
+      id: 3,
+      name: 'Lulusar Lake',
+      image: '/lulusar_lake.jpg',
+      shortDescription:
+        'A serene turquoise lake located on the scenic Babusar Pass route.'
+    },
+    {
+      id: 4,
+      name: 'Kunhar River',
+      image: '/kunhar_river.jpg',
+      shortDescription:
+        'A beautiful glacier-fed river famous for rafting and riverside scenery.'
+    }
+  ],
+
+  highlights: [
+    'Lake Saif-ul-Malook',
+    'Babusar Top',
+    'Lulusar Lake',
+    'Kunhar River',
+    'Siri Paye Meadows',
+    'Kiwai Waterfall',
+    'River Rafting',
+    'Photography Stops'
+  ],
+
+  includedServices: [
+    'Luxury AC Coaster / Grand Cabin',
+    'Hotel Accommodation',
+    'Breakfast & Dinner',
+    'Saif-ul-Malook Jeep Transfer',
+    'Professional Tour Guide',
+    'Bonfire Night',
+    'Photography Assistance',
+    'Basic First Aid Kit'
+  ],
+
+  excludedServices: [
+    'Horse Riding Charges',
+    'River Rafting',
+    'Lunch',
+    'Personal Shopping',
+    'Travel Insurance',
+    'Anything Not Mentioned'
+  ],
+
+  thingsToCarry: [
+    'Warm Jacket',
+    'Comfortable Shoes',
+    'Raincoat',
+    'Sunglasses',
+    'Power Bank',
+    'Water Bottle',
+    'Personal Medicines',
+    'Original CNIC'
+  ],
+
+  cancellationPolicy:
+    'Cancellation 10 days before departure: 70% refund. 5–9 days before departure: 50% refund. Less than 5 days before departure: No refund.',
+
+  difficulty: 'Easy',
+
+  groupSize: '15 - 30 Persons',
+
+  nextDeparture: 'Aug 22, 2026',
+
+  transport: 'Luxury AC Coaster / Grand Cabin',
+
+  accommodation: 'Hotel in Main Naran Bazaar',
+
+  meals: 'Breakfast + Dinner',
+
+  elevation: '13,690 ft',
+
+  bestSeason: 'May - September',
+
+  description:
+    'Experience one of Pakistan’s most famous mountain destinations. Visit the magical Lake Saif-ul-Malook, enjoy the breathtaking Babusar Top, admire the beauty of Lulusar Lake, explore the Kunhar River and create unforgettable memories in the heart of Kaghan Valley.',
+
+  featured: false,
+
+  itinerary: [
+    {
+      day: 1,
+      title: 'Islamabad to Naran',
+      description:
+        'Travel via Balakot and Kaghan Valley with scenic stops at Kiwai Waterfall and the Kunhar River before checking into your hotel in Naran.'
+    },
+    {
+      day: 2,
+      title: 'Saif-ul-Malook & Babusar Top',
+      description:
+        'Take a jeep ride to the famous Lake Saif-ul-Malook, then continue towards Lulusar Lake and Babusar Top for spectacular mountain views.'
+    },
+    {
+      day: 3,
+      title: 'Return to Islamabad',
+      description:
+        'Visit scenic viewpoints along the Kaghan Valley, enjoy shopping in Naran Bazaar, and return to Islamabad with unforgettable memories.'
+    }
+  ]
+},
   {
-    id: 'naran-kaghan-tour',
-    title: 'Naran Kaghan, Saif-ul-Malook & Babusar Top',
-    destination: 'Naran Kaghan',
-    duration: '3 Days / 2 Nights',
-    durationDays: 3,
-    pricePKR: 28000,
-    origPricePKR: 35000,
-    rating: 4.85,
-    reviewCount: 210,
-    image: '/naran_kaghan_highway.jpg',
-    gallery: [
-      '/naran_kaghan_highway.jpg',
-      '/naran_kaghan_dudipatsar_lake.jpg',
-      '/naran_kaghan_valley_road.jpg'
-    ],
-    highlights: [
-      'Lake Saif-ul-Malook (Fairy Tale Lake)',
-      'Siri Paye Meadows Jeep Ride',
-      'Babusar Top Pass (13,690 ft)',
-      'Lulusar Lake Viewpoint',
-      'River Rafting on Kunhar River'
-    ],
-    includedServices: [
-      'Coaster / Grand Cabin Transport',
-      'Hotel Accommodation in Main Naran Bazaar',
-      'Breakfasts & Dinners',
-      'Saif-ul-Malook Jeep Fare',
-      'Tour Manager'
-    ],
-    excludedServices: [
-      'Rafting & Horse Riding Fees',
-      'Midday lunches',
-      'Personal shopping'
-    ],
-    difficulty: 'Easy',
-    groupSize: '15 - 30 Persons',
-    nextDeparture: 'Aug 22, 2026',
-    description: 'The most popular short weekend gateway. Discover the legendary Lake Saif-ul-Malook, cool off along the Kunhar river, and cross Babusar Top.',
-    featured: false,
-    itinerary: [
-      { day: 1, title: 'Islamabad to Naran via Balakot', description: 'Drive along River Kunhar, stop at Kiwai waterfall, check into Naran hotel.' },
-      { day: 2, title: 'Saif-ul-Malook & Babusar Top', description: 'Morning jeep ride to Lake Saif-ul-Malook. Afternoon trip to Lulusar Lake and Babusar Top.' },
-      { day: 3, title: 'Siri Paye Meadows & Return', description: 'Morning trip to Siri Paye meadows, start return journey to Islamabad.' }
-    ]
-  },
-  {
-    id: 'astore-minimarg-hidden',
-    title: 'Astore, Minimarg & Rainbow Lake Hidden Gems',
-    destination: 'Astore & Minimarg',
-    duration: '6 Days / 5 Nights',
-    durationDays: 6,
-    pricePKR: 75000,
-    origPricePKR: 88000,
-    rating: 4.99,
-    reviewCount: 52,
-    image: '/rainbow_lake_minimarg.jpg',
-    gallery: [
-      '/rainbow_lake_minimarg.jpg'
-    ],
-    highlights: [
-      'Rainbow Lake Minimarg (Pakistan’s Most Beautiful Lake)',
-      'Burzil Pass (13,808 ft)',
-      'Rama Meadows & Rama Lake Trek',
-      'Domel & Chillam Village Excursions',
-      'Untouched Pine Forests of Astore'
-    ],
-    includedServices: [
-      '4x4 Land Cruiser Jeeps for whole trip',
-      'NOC / Security Permits management',
-      'Best available guest house stays',
-      'All Meals & Evening Tea',
-      'Professional Expedition Guide'
-    ],
-    excludedServices: [
-      'Personal warm attire',
-      'Gratuities'
-    ],
-    difficulty: 'Moderate',
-    groupSize: '8 - 12 Persons',
-    nextDeparture: 'Aug 25, 2026',
-    description: 'An exclusive trip to Pakistan’s best-kept secret. Explore Rainbow Lake in Minimarg, cross Burzil Pass, and experience unmatched untouched tranquility.',
-    featured: true,
-    itinerary: [
-      { day: 1, title: 'Islamabad to Chilas', description: 'Depart early, drive via Babusar Top to Chilas.' },
-      { day: 2, title: 'Chilas to Astore & Rama Meadows', description: 'Drive into Astore, visit Rama Lake and night stay in Rama.' },
-      { day: 3, title: 'Crossing Burzil Pass to Minimarg', description: 'Drive through high altitude pass to Minimarg valley, visit Rainbow Lake.' },
-      { day: 4, title: 'Domel Valley & Chillam', description: 'Explore Domel near border area, return to Astore.' },
-      { day: 5, title: 'Astore to Besham / Chilas', description: 'Drive back along Indus river highway.' },
-      { day: 6, title: 'Arrival in Islamabad', description: 'Return to Islamabad.' }
-    ]
-  }
+  id: 'astore-minimarg-hidden',
+  title: 'Astore, Minimarg & Rainbow Lake Hidden Gems',
+  destination: 'Astore & Minimarg',
+  duration: '6 Days / 5 Nights',
+  durationDays: 6,
+
+  pricePKR: 75000,
+  origPricePKR: 88000,
+
+  rating: 4.99,
+  reviewCount: 52,
+
+  image: '/rainbow_lake_minimarg.jpg',
+
+  gallery: [
+    '/rainbow_lake_minimarg.jpg',
+    '/rama_meadows.jpg',
+    '/rama_lake.jpg',
+    '/burzil_pass.jpg',
+    '/minimarg_valley.jpg',
+    '/domel_valley.jpg',
+    '/chillam_village.jpg',
+    '/astore_pine_forest.jpg'
+  ],
+
+  destinationGallery: [
+    {
+      id: 1,
+      name: 'Rainbow Lake',
+      image: '/rainbow_lake_minimarg.jpg',
+      shortDescription:
+        'A mesmerizing alpine lake famous for its crystal-clear water and colorful mountain reflections.'
+    },
+    {
+      id: 2,
+      name: 'Rama Meadows',
+      image: '/rama_meadows.jpg',
+      shortDescription:
+        'A lush green meadow surrounded by pine forests and breathtaking mountain scenery.'
+    },
+    {
+      id: 3,
+      name: 'Burzil Pass',
+      image: '/burzil_pass.jpg',
+      shortDescription:
+        'A historic high-altitude mountain pass connecting Astore Valley with Minimarg.'
+    },
+    {
+      id: 4,
+      name: 'Minimarg Valley',
+      image: '/minimarg_valley.jpg',
+      shortDescription:
+        'One of Pakistan’s hidden gems, offering untouched landscapes, rivers, and peaceful valleys.'
+    }
+  ],
+
+  highlights: [
+    'Rainbow Lake',
+    'Burzil Pass',
+    'Minimarg Valley',
+    'Rama Meadows',
+    'Rama Lake',
+    'Domel Valley',
+    'Chillam Village',
+    'Off-Road 4x4 Adventure'
+  ],
+
+  includedServices: [
+    'Luxury 4x4 Land Cruiser',
+    'Guest House Accommodation',
+    'Breakfast, Lunch & Dinner',
+    'Professional Expedition Guide',
+    'NOC & Security Permits',
+    'Bonfire Night',
+    'Photography Assistance',
+    'Basic First Aid Kit'
+  ],
+
+  excludedServices: [
+    'Personal Expenses',
+    'Travel Insurance',
+    'Warm Clothing Rental',
+    'Horse Riding Charges',
+    'Tips & Gratuities',
+    'Anything Not Mentioned'
+  ],
+
+  thingsToCarry: [
+    'Warm Jacket',
+    'Hiking Shoes',
+    'Raincoat',
+    'Power Bank',
+    'Torch',
+    'Sunglasses',
+    'Personal Medicines',
+    'Original CNIC'
+  ],
+
+  cancellationPolicy:
+    'Cancellation 10 days before departure: 70% refund. 5–9 days before departure: 50% refund. Less than 5 days before departure: No refund.',
+
+  difficulty: 'Moderate',
+
+  groupSize: '8 - 12 Persons',
+
+  nextDeparture: 'Aug 25, 2026',
+
+  transport: 'Luxury 4x4 Land Cruiser',
+
+  accommodation: 'Premium Guest Houses',
+
+  meals: 'Breakfast + Lunch + Dinner',
+
+  elevation: '13,808 ft',
+
+  bestSeason: 'June - September',
+
+  description:
+    'Journey into Pakistan’s hidden paradise with an unforgettable adventure through Astore Valley, Rama Meadows, Burzil Pass, Minimarg Valley, and the spectacular Rainbow Lake. Experience untouched alpine landscapes, dense pine forests, crystal-clear lakes, and thrilling off-road adventures.',
+
+  featured: true,
+
+  itinerary: [
+    {
+      day: 1,
+      title: 'Islamabad to Chilas',
+      description:
+        'Depart from Islamabad via Hazara Motorway and Babusar Pass (season permitting). Enjoy scenic mountain landscapes before overnight stay in Chilas.'
+    },
+    {
+      day: 2,
+      title: 'Astore Valley & Rama Meadows',
+      description:
+        'Drive into Astore Valley, visit the breathtaking Rama Meadows and Rama Lake, explore the surrounding pine forests, and stay overnight.'
+    },
+    {
+      day: 3,
+      title: 'Burzil Pass & Rainbow Lake',
+      description:
+        'Cross the spectacular Burzil Pass and enter Minimarg Valley. Explore the magnificent Rainbow Lake and enjoy the untouched beauty of the region.'
+    },
+    {
+      day: 4,
+      title: 'Minimarg, Domel & Chillam',
+      description:
+        'Visit Domel Valley and Chillam Village, discover remote landscapes, rivers, and picturesque mountain scenery before returning to Astore.'
+    },
+    {
+      day: 5,
+      title: 'Return Journey',
+      description:
+        'Drive back through the Karakoram Highway with scenic photography stops and overnight stay at Chilas or Besham.'
+    },
+    {
+      day: 6,
+      title: 'Arrival in Islamabad',
+      description:
+        'Return to Islamabad with unforgettable memories of Pakistan’s hidden alpine paradise.'
+    }
+  ]
+}
 ];
 
 export const UPCOMING_TRIPS: UpcomingTrip[] = [

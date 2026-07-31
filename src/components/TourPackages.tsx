@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { TourPackage, FilterState } from '../types';
 import { TOUR_PACKAGES, ALL_DESTINATIONS } from '../data/travelData';
-import { PackageDetailModal } from './PackageDetailModal';
+import PackageDetailModal from './PackageDetailModal';
 import { 
   Search, 
   Filter, 
