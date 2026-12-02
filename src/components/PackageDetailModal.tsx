@@ -118,7 +118,7 @@ const PackageDetailModal: React.FC<PackageDetailModalProps> = ({
 
       <div className="flex items-center gap-2">
         <Calendar className="w-4 h-4" />
-        <span>{pkg.nextDeparture}</span>
+        <span> Next Departure {pkg.nextDeparture}</span>
       </div>
 
     </div>
